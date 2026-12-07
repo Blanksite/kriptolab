@@ -23,9 +23,11 @@
 /* Subtle lab grid background */
 .bg-lab-grid {
   background-image:
-    linear-gradient(to right, rgba(34, 211, 238, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(34, 211, 238, 0.04) 1px, transparent 1px);
-  background-size: 36px 36px;
+    radial-gradient(circle at 18% 0%, rgba(34, 211, 238, 0.08), transparent 36%),
+    radial-gradient(circle at 85% 12%, rgba(16, 185, 129, 0.06), transparent 32%),
+    linear-gradient(to right, rgba(34, 211, 238, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 211, 238, 0.035) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
 }
 
 /* Custom sleek scrollbars */

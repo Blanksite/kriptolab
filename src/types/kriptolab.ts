@@ -1,5 +1,7 @@
 export type Lang = 'id' | 'en';
 
+export type UiMode = 'beginner' | 'pro';
+
 export type RiskLevel = 'quantum_safe' | 'conditional' | 'quantum_exposed';
 
 export type ArtifactEcosystem =
